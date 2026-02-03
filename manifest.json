@@ -1,0 +1,16 @@
+{
+    "name": "Free Online Tools",
+    "short_name": "Tools",
+    "description": "A collection of online tools including calculators, date and time utilities, unit and data converters, color tools, hashes, and more. Fast and browser based.",
+    "start_url": "/free-online-tools/",
+    "display": "standalone",
+    "background_color": "#ffffff",
+    "theme_color": "#006aff",
+    "icons": [
+        {
+            "src": "/free-online-tools/favicon.svg",
+            "sizes": "any",
+            "type": "image/svg+xml"
+        }
+    ]
+}
